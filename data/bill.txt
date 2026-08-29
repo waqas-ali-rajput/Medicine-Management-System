@@ -1,0 +1,28 @@
+Bill ID: 1
+DateTime: 2026-04-25T19:36:33.044191
+Sacvin x 4 = 160.0
+Calpol x 2 = 140.0
+Panadol x 6 = 120.0
+Subtotal: 420.0
+Discount: 0.0
+GST: 21.0
+Final Amount: 441.0
+-----------------------------------
+Bill ID: 2
+DateTime: 2026-04-25T19:37:24.158728200
+Sacvin x 7 = 280.0
+Calpol x 3 = 210.0
+Subtotal: 490.0
+Discount: 0.0
+GST: 24.5
+Final Amount: 514.5
+-----------------------------------
+Bill ID: 1
+DateTime: 2026-04-27T09:47:20.201331700
+Panadol x 2 = 40.0
+Sacvin x 2 = 80.0
+Subtotal: 120.0
+Discount: 0.0
+GST: 6.0
+Final Amount: 126.0
+-----------------------------------
